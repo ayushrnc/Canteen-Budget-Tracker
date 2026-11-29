@@ -1,3 +1,11 @@
+FOCP PROJECT 
+MADE BY SWASTIK AGARWAL(26U020126)
+        ARPIT TIWARI (26U020127)
+        AYUSH MUNDA (26U020128)
+SUBJECT CODE - CSE-1003
+
+
+
 # Canteen Budget Tracker
 
 A lightweight command-line expense and budget tracker written in C. It comes pre-loaded with common institute canteen items (Samosa, Chai, Coffee, etc.) and saves your data between sessions.
